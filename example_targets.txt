@@ -1,0 +1,12 @@
+# Example Target List
+# One target per line
+# Lines starting with # are comments
+
+# Domain examples (will run domain-based modules)
+example.com
+testsite.com
+
+# URL examples (will run URL-based modules)
+https://example.com
+https://api.example.com
+https://app.testsite.com/login
