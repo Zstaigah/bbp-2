@@ -9,6 +9,22 @@ pip install -r requirements.txt
 
 ## Basic Usage
 
+### Option 1: Interactive TUI (Recommended)
+
+```bash
+# Launch interactive menu
+python tui_menu.py
+```
+
+The TUI provides:
+- Guided scan setup
+- Module management
+- Past scan viewer
+- OWASP comparison
+- Settings configuration
+
+### Option 2: Command Line
+
 ```bash
 # Create a target file
 cat > my_targets.txt << EOF
@@ -29,6 +45,24 @@ scans/<scope_name>/<timestamp>/report.json
 ```
 
 Plus real-time terminal output with findings.
+
+## OWASP Comparison
+
+After running scans, compare findings to OWASP Top 10:
+
+```bash
+# Analyze latest scan
+python owasp_compare.py
+
+# Interactive menu with more options
+python owasp_compare.py --standalone
+```
+
+Features:
+- Maps findings to OWASP Top 10 2021
+- Shows CWE (Common Weakness Enumeration) codes
+- Calculates aggregate risk scores
+- Export to JSON for reporting
 
 ## Performance Tips
 
